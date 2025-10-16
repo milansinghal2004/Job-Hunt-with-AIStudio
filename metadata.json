@@ -1,0 +1,5 @@
+{
+  "name": "Job Hunt",
+  "description": "An application that acts as a personal, automated job-seeking assistant. It allows a user to upload their resume, automatically finds and ranks relevant job openings, and assists in the application process using the Google Gemini API.",
+  "requestFramePermissions": []
+}
